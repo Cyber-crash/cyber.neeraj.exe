@@ -7,7 +7,7 @@
 }
 
 body {
-    /* Deep space background matching the image */
+    /* Deep space background matching the premium reference */
     background: radial-gradient(circle at 50% 30%, #1a1a3a 0%, #050510 100%);
     background-color: #050510;
     color: white;
@@ -106,18 +106,23 @@ body {
 }
 
 /* Main Typography */
+/* Update your H1 section */
 h1 {
     font-size: 4.5rem;
     font-weight: 700;
     letter-spacing: -1px;
     margin-bottom: 15px;
+    display: block; /* Ensures the name stays centered */
 }
 
+/* Ensure the gradient class looks like this */
 .gradient-text {
     background: linear-gradient(to right, #60a5fa, #c084fc);
+    -webkit-background-clip: text;
+    background-clip: text; /* Added for standard browser support */
     -webkit-text-fill-color: transparent;
+    display: inline-block; /* Crucial for clipping to work on some browsers */
 }
-
 .role {
     color: #94a3b8;
     font-size: 1.1rem;
@@ -193,6 +198,7 @@ h1 {
     background: rgba(51, 65, 85, 0.4);
     color: white;
 }
+
 /* --- Footer Styling --- */
 .footer {
     margin-top: 80px;
